@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+config.json
+fish.log
+run.out
+fish.pid
+stop
+bobber_history.json
+static_masks.npz
+delay_stats.json
+traces/
+*.png

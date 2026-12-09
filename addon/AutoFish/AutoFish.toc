@@ -1,0 +1,6 @@
+## Interface: 11200
+## Title: AutoFish |cff66ccff自动钓鱼|r
+## Notes: 自动钓鱼助手：自动拾取、给外部脚本 fish.py 提供状态（需要 SuperWoW）
+## Version: 2.0
+## SavedVariables: AutoFishDB
+AutoFish.lua

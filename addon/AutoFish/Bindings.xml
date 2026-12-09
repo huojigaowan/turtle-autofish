@@ -1,0 +1,8 @@
+<Bindings>
+	<Binding name="AUTOFISH_CAST" header="AUTOFISH">
+		AutoFish_Cast()
+	</Binding>
+	<Binding name="AUTOFISH_TOGGLE">
+		AutoFish_Toggle()
+	</Binding>
+</Bindings>
